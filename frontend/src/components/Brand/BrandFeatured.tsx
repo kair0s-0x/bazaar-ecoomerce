@@ -5,7 +5,7 @@ import BrandCard from './BrandCard'
 const BrandFeatured = () => {
   return (
     <div className="container">
-      <SubTitle title="Brand" btnTitle="More" />
+      <SubTitle title="Brand" btnTitle="More" to='/all-brand' />
 
       <div className=" flex items-center justify-center md:justify-between flex-wrap">
         {brands.slice(0, 4).map((brand) => (
